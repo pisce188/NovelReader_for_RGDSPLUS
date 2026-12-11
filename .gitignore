@@ -1,0 +1,18 @@
+# 构建产物
+build/
+dist/
+# Go 后端二进制（由 go-novel-dl 源码构建，见 README）
+novel-dl
+
+# 运行时数据与缓存（书架、进度、书源库）
+cache/
+data/
+
+# 发布包与日志
+*.zip
+*.tar.gz
+*.log
+
+# macOS / Python
+.DS_Store
+__pycache__/
